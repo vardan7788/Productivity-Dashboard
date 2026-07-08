@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productivity Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="dynamicBackground" class="app-bg">
+
+  <header class="topbar">
+    <h1>Productivity Dashboard</h1>
+    <div class="topbar-right">
+      <span id="dateTimeDisplay" class="date-time"></span>
+      <button id="themeToggle" class="theme-toggle">🌙</button>
+    </div>
+  </header>
+
+  <main id="dashboard" class="dashboard">
+
+    <div class="card" data-feature="todo">
+      <div class="card-icon">📝</div>
+      <h2>Todo List</h2>
+      <p>Manage your daily tasks</p>
+    </div>
+
+    <div class="card" data-feature="planner">
+      <div class="card-icon">🗓️</div>
+      <h2>Daily Planner</h2>
+      <p>Plan your day hour by hour</p>
+    </div>
+
+    <div class="card" data-feature="quote">
+      <div class="card-icon">💡</div>
+      <h2>Motivation</h2>
+      <p>Get inspired</p>
+    </div>
+
+    <div class="card" data-feature="pomodoro">
+      <div class="card-icon">⏱️</div>
+      <h2>Pomodoro Timer</h2>
+      <p>Stay focused</p>
+    </div>
+
+    <div class="card" data-feature="weather">
+      <div class="card-icon">☁️</div>
+      <h2>Weather</h2>
+      <p>Check current weather</p>
+    </div>
+
+    <div class="card" data-feature="goals">
+      <div class="card-icon">🎯</div>
+      <h2>Daily Goals</h2>
+      <p>Track your progress</p>
+    </div>
+
+  </main>
+
+  <section id="todo" class="feature-view">
+    <button class="back-btn">⬅ Back to Dashboard</button>
+    <h2>Todo List</h2>
+    <div class="input-row">
+      <input type="text" id="todoInput" placeholder="Add a new task">
+      <button id="addTodoBtn">Add Task</button>
+    </div>
+    <ul id="todoList" class="todo-list"></ul>
+  </section>
+
+  <section id="planner" class="feature-view">
+    <button class="back-btn">⬅ Back to Dashboard</button>
+    <h2>Daily Planner</h2>
+    <div id="plannerList" class="planner-list"></div>
+  </section>
+
+  <section id="quote" class="feature-view">
+    <button class="back-btn">⬅ Back to Dashboard</button>
+    <h2>Motivation Quote</h2>
+    <div class="quote-box">
+      <p id="quoteText">Click the button below to get inspired</p>
+      <p id="quoteAuthor"></p>
+      <button id="newQuoteBtn">New Quote</button>
+    </div>
+  </section>
+
+  <section id="pomodoro" class="feature-view">
+    <button class="back-btn">⬅ Back to Dashboard</button>
+    <h2>Pomodoro Timer</h2>
+    <div class="pomodoro-box">
+      <p id="sessionLabel">Work Session</p>
+      <h1 id="timerDisplay">25:00</h1>
+      <div class="timer-controls">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="weather" class="feature-view">
+    <button class="back-btn">⬅ Back to Dashboard</button>
+    <h2>Weather</h2>
+    <div id="weatherBox" class="weather-box">
+      <p>Loading weather...</p>
+    </div>
+  </section>
+
+  <section id="goals" class="feature-view">
+    <button class="back-btn">⬅ Back to Dashboard</button>
+    <h2>Daily Goals</h2>
+    <div class="input-row">
+      <input type="text" id="goalInput" placeholder="Add a new goal">
+      <button id="addGoalBtn">Add Goal</button>
+    </div>
+    <p id="goalProgress">0 of 0 completed</p>
+    <ul id="goalList" class="goal-list"></ul>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
